@@ -1,4 +1,4 @@
 #comentario
 name = 'luis'
 int edad = 19
-print($'la edad es {edad})
+print($'la edad es {edad}')
