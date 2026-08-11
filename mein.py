@@ -1,3 +1,4 @@
 #comentario
 name = 'luis'
-print(name)
+int edad = 19
+print($'la edad es {edad})
